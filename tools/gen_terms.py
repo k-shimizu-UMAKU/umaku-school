@@ -25,8 +25,8 @@ BANK = [
 PAGES = {
     'senyo-fc-terms.html': dict(
         name='SENYO F.C.', full='SENYO F.C.（泉陽フットボールクリニック）', accent='#D7262C', soft='#FDECEC',
-        back='senyo-fc.html', bank=BANK_KIYO, fees=[('年会費', '2,500'), ('月会費', '2,000')],
-        fee_note='遠征費など別途必要な場合があります。',
+        back='senyo-fc.html', bank=BANK_KIYO, fees=[('年会費', '2,500'), ('月謝（1ヶ月）', '2,000'), ('3ヶ月', '6,000'), ('6ヶ月', '12,000')],
+        fee_note='月謝は「1ヶ月・3ヶ月・6ヶ月」の更新プランからお選びいただけます。遠征費など別途必要な場合があります。',
         after='ご入金の確認が取れ次第、SENYO F.C.の会員用LINE公式アカウントへご招待します。次の練習スケジュールは、そちらでご確認ください。',
         title='SENYO FOOTBALL CLINIC 規約',
         intro='',
@@ -62,8 +62,8 @@ PAGES = {
         articles=[
             ('第1条（目的）', ['当スクールは、ヒップホップダンスを通じて、地域の子どもたちの健全な育成と身体活動の機会を提供することを目的とします。']),
             ('第2条（クラス構成）', ['当スクールは、以下のクラスを設けています。指導内容はそれぞれのレベルに応じて構成されます。', '① 入門クラス：ダンス未経験者向け', '② 初級クラス：ダンス経験が浅い方、または少し経験がある方向け', '③ 中級クラス：一定の経験があり、さらにレベルアップを目指す方向け', '※ジャンルはHIPHOPを中心に、ストレッチ・アイソレーション・リズム取り・振付など、基礎を大切にした構成です。']),
-            ('第3条（活動場所）', ['活動は以下のいずれかの施設で行われます。会場は都度ご案内いたします。', 'フェニーチェ堺 小スタジオ', '大浜体育館']),
-            ('第4条（活動日・時間）', ['以下の時間帯にて、週2回の活動を予定しています。1回あたり45～60分のレッスンを基本とします。', '火曜日：17:00〜19:00の間で1クラス', '金曜日：17:30〜18:30']),
+            ('第3条（活動場所）', ['活動は以下のいずれかの施設で行われます。会場は都度ご案内いたします。', '堺市立市小学校', '関西大学 堺キャンパス']),
+            ('第4条（活動日・時間）', ['以下の時間帯にて活動します。', '金曜日：17:50〜18:40']),
             ('第5条（会費）', ['月会費：3,000円', '会費には、会場費・指導員報酬・雑費が含まれます。', 'お支払いは月初に指定の方法でお願いします（現金／振込など）。']),
             ('第6条（入退会・休会）', ['入会時には、申込フォームからの提出および月会費の納入が必要です。', '退会・休会を希望される場合は、前月末までにご連絡ください。', '月途中の退会でも、月会費の返金はできかねます。']),
             ('第7条（保険）', ['参加者の万一の怪我などに備え、スポーツ保険に加入することを推奨しています。詳細は別途ご案内いたします。']),
@@ -81,7 +81,7 @@ BACK = '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" 
 
 def page(fn, d):
     e = html.escape
-    fees = ''.join(f'<div class="flex-1 min-w-[8rem] bg-ac-soft rounded-2xl px-5 py-4"><p class="text-sm font-bold text-ac">{k}</p><p class="mt-1 font-display font-black text-kon"><span class="text-3xl">{v}</span> 円</p></div>' for k, v in d['fees'])
+    fees = ''.join(f'<div class="flex-1 min-w-[8rem] bg-ac-soft rounded-2xl px-5 py-4"><p class="text-sm font-bold text-ac">{k}</p><p class="mt-1 font-display font-black text-kon whitespace-nowrap"><span class="text-[1.65rem] sm:text-3xl">{v}</span> 円</p></div>' for k, v in d['fees'])
     note = f'<p class="mt-3 text-sm text-slate-500">※{d["fee_note"]}</p>' if d['fee_note'] else ''
     bank = ''.join(f'<div class="grid grid-cols-[6rem_1fr] gap-3 py-3 border-b border-kon/10 last:border-0"><dt class="text-sm font-bold text-kon">{k}</dt><dd class="min-w-0 flex items-center justify-between gap-2 flex-wrap"><span class="select-all font-medium">{v}</span>' + (f'<button type="button" class="copy shrink-0 inline-flex items-center gap-1 text-xs font-bold text-ac border border-ac/40 rounded-full px-3 py-1.5" data-copy="{v}">{ICON_COPY}コピー</button>' if k == '口座番号' else '') + '</dd></div>' for k, v in d.get('bank', BANK))
     arts = ''
