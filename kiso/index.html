@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>きそ体操教室｜ウマクスクール</title>
+<meta name="description" content="阪堺病院SCAのトレーナーによる、小学生向けの体づくり教室。適性診断（測定）と、ケガをしにくい基礎体幹づくりで、どのスポーツにも活きる体を育てます。単独コースと、各競技の事前体操としてのセット開催があります。">
+<meta property="og:title" content="きそ体操教室｜ウマクスクール">
+<meta property="og:description" content="阪堺病院SCAのトレーナーによる、小学生向けの体づくり教室。適性診断（測定）と、ケガをしにくい基礎体幹づくりで、どのスポーツにも活きる体を育てます。単独コースと、各競技の事前体操としてのセット開催があります。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://k-shimizu-umaku.github.io/umaku-school/kiso/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.tw.css">
+<script type="text/tailwind-config">
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      kon:  { light:'#EEF3FB', DEFAULT:'#22346B', deep:'#161F45' },
+      vita: { orange:'#F5821F', dark:'#D96D08', green:'#3E9B4F', greenlight:'#E9F5EB', yellow:'#F9B915' },
+      ac:   { DEFAULT:'#3E9B4F', dark:'#2F7D3E', soft:'#E9F5EB' },
+    },
+    fontFamily: { display:['"Zen Maru Gothic"','sans-serif'], body:['"Noto Sans JP"','sans-serif'] },
+    boxShadow: { card:'0 6px 24px -10px rgba(34,52,107,.28)' },
+  } }
+}
+</script>
+<style>
+  html { scroll-behavior:smooth; scroll-padding-top:5rem; }
+  .lane { background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.18) 0 2px, transparent 2px 64px); }
+  .dots { background-image: radial-gradient(rgba(34,52,107,.10) 1.5px, transparent 1.5px); background-size:18px 18px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body class="font-body text-[15px] md:text-base text-slate-700 bg-white antialiased">
+
+<!-- GNAV -->
+<style>
+.gn{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(34,52,107,.1);font-family:"Noto Sans JP",sans-serif}
+.gn *{box-sizing:border-box}
+.gn-in{max-width:72rem;margin:0 auto;padding:0 16px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gn-logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex-shrink:0}
+.gn-logo img{height:34px;width:auto;display:block}
+.gn-logo b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;color:#22346B;font-size:17px;line-height:1.2}
+.gn-logo small{display:block;color:#64748b;font-size:11px;letter-spacing:.04em}
+.gn-pc{display:none;align-items:center;gap:22px;font-size:14px;font-weight:500;white-space:nowrap}
+.gn-pc>a,.gn-dd>button{color:#22346B;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:8px 0;display:inline-flex;align-items:center;gap:4px}
+.gn-pc>a:hover,.gn-dd>button:hover{color:#F5821F}
+.gn-ev{color:#D96D08!important;font-weight:700}
+.gn-ev:before{content:"";width:8px;height:8px;border-radius:50%;background:#F5821F;display:inline-block;margin-right:2px}
+.gn .gn-cta,.gn-pc>a.gn-cta{display:inline-flex;align-items:center;gap:6px;background:#F5821F;color:#fff!important;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;text-decoration:none;box-shadow:0 6px 24px -10px rgba(34,52,107,.28);white-space:nowrap}
+.gn .gn-cta:hover{background:#D96D08;color:#fff}
+.gn-dd{position:relative}
+.gn-dd svg{transition:transform .2s}
+.gn-dd.open svg{transform:rotate(180deg)}
+.gn-sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:270px;background:#fff;border:1px solid rgba(34,52,107,.1);border-radius:16px;box-shadow:0 16px 40px -12px rgba(34,52,107,.35);padding:8px;display:none}
+.gn-dd.open .gn-sub{display:block}
+@media (hover:hover) and (min-width:1024px){.gn-dd:hover .gn-sub{display:block}.gn-dd:hover svg{transform:rotate(180deg)}}
+.gn-sub a{display:block;padding:10px 12px;border-radius:10px;color:#22346B;text-decoration:none}
+.gn-sub a:hover,.gn-sub a.cur{background:#EEF3FB}
+.gn-sub a b{display:block;font-weight:700;font-size:14px}
+.gn-sub a span{display:block;font-size:12px;color:#64748b;margin-top:1px}
+.gn-sub hr{border:0;border-top:1px solid #eef2f7;margin:6px 4px}
+.gn-sub .gn-all{font-size:13px;font-weight:700;color:#D96D08}
+.gn-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;background:none;color:#22346B;border-radius:10px;cursor:pointer}
+.gn-btn:hover{background:#EEF3FB}
+.gn-btn .x{display:none}.gn.open .gn-btn .x{display:block}.gn.open .gn-btn .h{display:none}
+.gn-sp{display:none;border-top:1px solid rgba(34,52,107,.1);background:#fff;max-height:calc(100vh - 64px);overflow-y:auto}
+.gn.open .gn-sp{display:block}
+.gn-sp nav{padding:8px 16px 20px;display:flex;flex-direction:column}
+.gn-sp a,.gn-sp summary{display:flex;align-items:center;justify-content:space-between;padding:14px 4px;border-bottom:1px solid #f1f5f9;color:#22346B;font-weight:500;font-size:15px;text-decoration:none;cursor:pointer;list-style:none}
+.gn-sp summary::-webkit-details-marker{display:none}
+.gn-sp details[open] summary svg{transform:rotate(180deg)}
+.gn-sp .gn-kids{background:#F8FAFC;border-radius:12px;margin:6px 0 4px;padding:2px 12px}
+.gn-sp .gn-kids a{font-size:14px;padding:12px 2px}
+.gn-sp .gn-kids a:last-child{border-bottom:0}
+.gn-sp .gn-kids a span{font-size:11px;color:#64748b;font-weight:400;margin-left:8px;text-align:right}
+.gn-sp .gn-kids a.cur{color:#D96D08;font-weight:700}
+.gn-sp .gn-cta{justify-content:center;margin-top:16px;padding:14px;font-size:15px}
+@media (min-width:1024px){.gn-pc{display:flex}.gn-btn,.gn-sp,.gn.open .gn-sp{display:none!important}}
+@media (max-width:380px){.gn-logo small{display:none}}
+@media (min-width:1024px) and (max-width:1199px){.gn-logo small{display:none}.gn-pc{gap:14px;font-size:13px}.gn .gn-cta{padding:9px 14px;font-size:13px}}
+</style>
+<header id="gnav" class="gn">
+  <div class="gn-in">
+    <a href="../" class="gn-logo" aria-label="ウマクスクールのトップへ"><img src="../img/um.png" alt=""><span><b>ウマクスクール</b><small>堺区の総合型地域スポーツクラブ</small></span></a>
+    <nav class="gn-pc" aria-label="グローバルメニュー">
+      <a href="../#vision">私たちの想い</a>
+      <div class="gn-dd"><button type="button" aria-expanded="false" aria-haspopup="true">プログラム<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button>
+        <div class="gn-sub"><a href="../senyo-fc.html"><b>サッカー</b><span>SENYO F.C.</span></a><a href="../dance.html"><b>ダンス</b><span>SAKAI DANCE ZONE</span></a><a href="../running/"><b>走り方教室</b><span>阪堺病院SCAの体づくりつき</span></a><a href="../kiso/" class="cur" aria-current="page"><b>きそ体操教室</b><span>阪堺病院SCA・適性診断と体づくり</span></a><a href="../volleyball/"><b>バレーボール教室</b><span>小4〜・親子OK</span></a><a href="../shokuiku/"><b>食育講習会</b><span>講師：小林勉シェフ</span></a><hr><a class="gn-all" href="../#programs">すべてのプログラムを見る →</a></div>
+      </div>
+      <a href="../#partners">連携体制</a><a href="../#schedule">スケジュール</a><a href="../#faq">よくある質問</a>
+      <a class="gn-ev" href="../academy/">12/13イベント</a>
+      <a class="gn-cta" href="../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry">体験を申し込む<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+    </nav>
+    <button type="button" class="gn-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnavSp">
+      <svg class="h" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="x" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div id="gnavSp" class="gn-sp">
+    <nav aria-label="メニュー">
+      <a href="../academy/" style="color:#D96D08;font-weight:700">● 12/13イベント「いい調子ACADEMY in 堺」</a>
+      <a href="../#vision">私たちの想い</a>
+      <details open><summary>プログラム<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary><div class="gn-kids"><a href="../senyo-fc.html">サッカー<span>SENYO F.C.</span></a><a href="../dance.html">ダンス<span>SAKAI DANCE ZONE</span></a><a href="../running/">走り方教室<span>阪堺病院SCAの体づくりつき</span></a><a href="../kiso/" class="cur" aria-current="page">きそ体操教室<span>阪堺病院SCA・適性診断と体づくり</span></a><a href="../volleyball/">バレーボール教室<span>小4〜・親子OK</span></a><a href="../shokuiku/">食育講習会<span>講師：小林勉シェフ</span></a><a href="../#programs" style="color:#D96D08;font-weight:700">すべてのプログラムを見る</a></div></details>
+      <a href="../#partners">連携体制</a><a href="../#schedule">スケジュール</a><a href="../#faq">よくある質問</a>
+      <a class="gn-cta" href="../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry">体験を申し込む<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+    </nav>
+  </div>
+</header>
+<script>
+(function(){var g=document.getElementById('gnav');if(!g)return;
+var b=g.querySelector('.gn-btn'),d=g.querySelector('.gn-dd'),db=d&&d.querySelector('button');
+if(b)b.addEventListener('click',function(){var o=g.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');});
+g.querySelectorAll('.gn-sp a').forEach(function(a){a.addEventListener('click',function(){g.classList.remove('open');b&&b.setAttribute('aria-expanded','false');});});
+if(db)db.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');db.setAttribute('aria-expanded',o);});
+document.addEventListener('click',function(e){if(d&&!d.contains(e.target)){d.classList.remove('open');db&&db.setAttribute('aria-expanded','false');}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){g.classList.remove('open');d&&d.classList.remove('open');}});
+})();
+</script>
+<!-- /GNAV -->
+
+<main>
+<section class="relative pt-16 overflow-hidden bg-kon-deep">
+  <div class="relative md:absolute md:inset-0">
+    <img src="../img/kiso_hero.jpg" alt="阪堺病院SCAのトレーナーが小学生のスタートダッシュを測定している様子" class="w-full aspect-[4/3] md:aspect-auto md:h-full object-cover" style="object-position:70% center">
+    <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-kon-deep to-transparent md:h-full md:inset-0 md:bg-gradient-to-r md:from-kon-deep md:via-kon-deep/75 md:to-transparent" aria-hidden="true"></div>
+  </div>
+  <div class="relative max-w-5xl mx-auto px-4 -mt-6 pb-10 md:mt-0 md:pt-28 md:pb-24 text-white">
+    <div class="md:max-w-xl">
+      <p class="inline-block bg-vita-green text-white text-xs font-bold px-3 py-1 rounded-full">小学生｜スポーツをしている子・これから始める子</p>
+      <h1 class="mt-4 font-display font-black text-[2.4rem] md:text-6xl leading-tight">きそ体操教室</h1>
+      <p class="mt-3 font-display font-bold text-lg md:text-2xl text-vita-yellow">ケガをしない体の「土台」を、<br class="sm:hidden">医療のプロと。</p>
+      <p class="mt-4 leading-relaxed text-white/90">阪堺病院SCAのトレーナーが主役の体づくり教室です。いまの体を<span class="font-bold text-white">測って知る「適性診断」</span>と、ケガをしにくい<span class="font-bold text-white">基礎体幹づくり</span>で、どのスポーツにも活きる体を育てます。</p>
+      
+      <div class="mt-6 flex flex-col sm:flex-row gap-3"><a href="../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry" class="inline-flex items-center justify-center gap-2 bg-vita-orange hover:bg-vita-dark text-white font-bold px-6 py-3.5 rounded-full shadow-card transition-colors">体験を申し込む <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a><a href="#coach" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 font-bold px-6 py-3.5 rounded-full transition-colors">指導するのは</a></div>
+      <p class="mt-5 text-xs text-white/60">写真：阪堺病院SCAによる測定の様子（写真提供：阪堺病院SCA）</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 dots">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-green tracking-widest text-xs">POINT</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">この教室の3つのポイント</h2>
+    <div class="mt-6 grid md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-vita-green text-3xl">01</p><p class="mt-2 font-bold text-kon">体を「測って」知る、適性診断</p><p class="mt-2 text-sm leading-relaxed">スピード・敏捷性・跳躍力・柔軟性などを測り、いまの体の強みと伸びしろを確かめます。どんなスポーツが向いているかを考えるヒントにも。</p></div>
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-vita-green text-3xl">02</p><p class="mt-2 font-bold text-kon">ケガをしにくい「基礎体幹」</p><p class="mt-2 text-sm leading-relaxed">正しい姿勢、体幹、関節の動く範囲（可動域）など、医療機関の知見をもとに、ケガをしにくい体の使い方を身につけます。</p></div>
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-vita-green text-3xl">03</p><p class="mt-2 font-bold text-kon">どのスポーツにも活きる動き</p><p class="mt-2 text-sm leading-relaxed">走る・跳ぶ・投げる・支えるの基本動作を、バランス・リズム・反応のトレーニングで。いまの競技にも、これからの競技にもつながります。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-green tracking-widest text-xs">STYLE</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">参加のしかたは2通り</h2>
+    <div class="mt-6 grid md:grid-cols-2 gap-5">
+      <div class="rounded-2xl border-2 border-vita-green/30 bg-vita-greenlight p-6">
+        <p class="inline-block bg-vita-green text-white text-xs font-bold px-3 py-1 rounded-full">単独コース</p>
+        <p class="mt-3 font-display font-black text-kon text-xl">きそ体操教室だけで参加</p>
+        <p class="mt-2 text-sm leading-relaxed">60分まるごと、SCAのトレーナーによる体づくり。適性診断と基礎体幹づくりにじっくり取り組みます。</p>
+      </div>
+      <div class="rounded-2xl border-2 border-kon/20 bg-kon-light p-6">
+        <p class="inline-block bg-kon text-white text-xs font-bold px-3 py-1 rounded-full">競技とセット</p>
+        <p class="mt-3 font-display font-black text-kon text-xl">各競技の前の「事前体操」として</p>
+        <p class="mt-2 text-sm leading-relaxed">競技の教室の前半に、きそ体操（ウォームアップ・体づくり）を組み合わせる日もあります。例：<a href="../running/" class="font-bold text-kon underline underline-offset-2">走り方教室</a>では前半がSCAの体づくり、後半が陸上指導員による走り方の技術です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-green tracking-widest text-xs">PHOTO</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">測定・指導の様子</h2>
+    <div class="mt-6 grid md:grid-cols-2 gap-4">
+      <figure><img src="../img/kiso_measure.jpg" alt="阪堺病院SCAのトレーナーが、並んだ子どもたちのスプリントを測定している様子" class="w-full rounded-2xl shadow-card aspect-[4/3] object-cover"><figcaption class="mt-2 text-xs text-slate-500">タブレットと計測機器で、スプリントのタイムを1人ずつ記録します。</figcaption></figure>
+      <figure><img src="../img/kiso_hero.jpg" alt="スタートダッシュの測定に取り組む小学生" class="w-full rounded-2xl shadow-card aspect-[4/3] object-cover"><figcaption class="mt-2 text-xs text-slate-500">スタートの姿勢から、加速する力を測ります。</figcaption></figure>
+    </div>
+    <p class="mt-3 text-xs text-slate-500">写真提供：阪堺病院SCA（お子さまの顔などはぼかしています）</p>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 bg-[#F6FAF7]">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-green tracking-widest text-xs">PROGRAM</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">単独コース 1回の流れ（例・60分）</h2>
+    <p class="mt-3 text-sm text-slate-500">内容は参加者の学年・人数に合わせて調整します。</p>
+    <ol class="mt-6 grid gap-3"><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-vita-green text-white font-display font-black grid place-items-center">1</span><p class="font-bold text-kon">ウォームアップ（約10分）</p><p class="mt-1 text-sm leading-relaxed">動物歩きやリズムあそびで、楽しく体を温めます。</p></li><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-vita-green text-white font-display font-black grid place-items-center">2</span><p class="font-bold text-kon">コーディネーション（約20分）</p><p class="mt-1 text-sm leading-relaxed">バランス・リズム・反応のトレーニング。ラダーやケンケンパ、ボールを使います。</p></li><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-vita-green text-white font-display font-black grid place-items-center">3</span><p class="font-bold text-kon">体幹・可動域（約15分）</p><p class="mt-1 text-sm leading-relaxed">正しい姿勢と、ケガをしにくい体の使い方を身につけます。</p></li><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-vita-green text-white font-display font-black grid place-items-center">4</span><p class="font-bold text-kon">チャレンジ（約10分）</p><p class="mt-1 text-sm leading-relaxed">ミニサーキットで、その日に練習した動きを発揮します。</p></li><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-vita-green text-white font-display font-black grid place-items-center">5</span><p class="font-bold text-kon">クールダウン（約5分）</p><p class="mt-1 text-sm leading-relaxed">ふりかえりとあいさつ。</p></li></ol>
+    <p class="mt-4 text-sm leading-relaxed bg-white rounded-2xl shadow-card p-5"><span class="font-bold text-kon">適性診断（測定）</span>は、教室の中で定期的に行う予定です。測った記録は、前回からの伸びが分かるように残していきます。</p>
+  </div>
+</section>
+
+<section id="coach" class="py-12 md:py-20 bg-kon-light">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-green tracking-widest text-xs">COACH</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">指導するのは</h2>
+    <div class="mt-6 bg-white rounded-3xl shadow-card p-6 md:p-8 grid md:grid-cols-[220px_1fr] gap-6 md:gap-8 items-start">
+      <img src="../img/coach_okano.jpg" alt="岡野敬一郎コーチ" class="w-44 md:w-full mx-auto rounded-2xl aspect-[3/4] object-cover object-top">
+      <div class="min-w-0">
+        <p class="text-sm font-bold text-vita-green">阪堺病院 SCA</p>
+        <p class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">岡野 敬一郎</p>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="text-xs font-bold bg-vita-greenlight text-vita-green px-3 py-1.5 rounded-full">JSPO-AT（日本スポーツ協会公認アスレティックトレーナー）</span>
+          <span class="text-xs font-bold bg-kon-light text-kon px-3 py-1.5 rounded-full">NSCA-CPT</span>
+        </div>
+        <ul class="mt-5 space-y-3 text-sm leading-relaxed border-l-2 border-vita-green/40 pl-5">
+          <li>大阪リゾート＆スポーツ専門学校 アスレティックトレーナー科 卒業</li>
+          <li>タチリュウコンディショニングジム（2016〜2021）<br><span class="text-slate-500">大学野球チーム・高校野球チーム（2校）・ボーイズリーグチーム・社会人ラグビーチームに帯同</span></li>
+          <li><span class="font-bold text-kon">東北楽天ゴールデンイーグルス</span>（2022〜2025）<br><span class="text-slate-500">一軍S&amp;Cコーチ</span></li>
+          <li>阪堺病院SCA（2026〜）<br><span class="text-slate-500">高校野球6チームのコンディショニングサポートを担当</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 bg-white">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-green tracking-widest text-xs">INFO</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">開催概要</h2>
+    <dl class="mt-6 bg-white rounded-2xl shadow-card px-5 md:px-7 py-2"><div class="grid grid-cols-[5.5rem_1fr] sm:grid-cols-[6.5rem_1fr] gap-3 py-3.5 border-b border-kon/10 last:border-0"><dt class="font-bold text-kon text-sm">対象</dt><dd class="text-sm leading-relaxed min-w-0">小学生（いまスポーツをしている子、これからスポーツを始める子）</dd></div><div class="grid grid-cols-[5.5rem_1fr] sm:grid-cols-[6.5rem_1fr] gap-3 py-3.5 border-b border-kon/10 last:border-0"><dt class="font-bold text-kon text-sm">時間</dt><dd class="text-sm leading-relaxed min-w-0">単独コースは60分（予定）</dd></div><div class="grid grid-cols-[5.5rem_1fr] sm:grid-cols-[6.5rem_1fr] gap-3 py-3.5 border-b border-kon/10 last:border-0"><dt class="font-bold text-kon text-sm">日程・会場</dt><dd class="text-sm leading-relaxed min-w-0"><span class="inline-block text-xs font-bold bg-vita-yellow/25 text-kon px-2 py-0.5 rounded">決まり次第お知らせ</span></dd></div><div class="grid grid-cols-[5.5rem_1fr] sm:grid-cols-[6.5rem_1fr] gap-3 py-3.5 border-b border-kon/10 last:border-0"><dt class="font-bold text-kon text-sm">参加費</dt><dd class="text-sm leading-relaxed min-w-0"><span class="inline-block text-xs font-bold bg-vita-yellow/25 text-kon px-2 py-0.5 rounded">決まり次第お知らせ</span></dd></div><div class="grid grid-cols-[5.5rem_1fr] sm:grid-cols-[6.5rem_1fr] gap-3 py-3.5 border-b border-kon/10 last:border-0"><dt class="font-bold text-kon text-sm">持ち物</dt><dd class="text-sm leading-relaxed min-w-0">運動しやすい服装・運動靴・飲み物</dd></div><div class="grid grid-cols-[5.5rem_1fr] sm:grid-cols-[6.5rem_1fr] gap-3 py-3.5 border-b border-kon/10 last:border-0"><dt class="font-bold text-kon text-sm">指導</dt><dd class="text-sm leading-relaxed min-w-0">阪堺病院SCA（岡野 敬一郎）</dd></div></dl>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 dots">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-green tracking-widest text-xs">FAQ</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">よくある質問</h2>
+    <div class="mt-6 grid gap-3"><details class="bg-white rounded-2xl shadow-card p-5"><summary class="font-bold text-kon cursor-pointer py-1">運動が苦手でも参加できますか？</summary><p class="mt-2 text-sm leading-relaxed">はい。体の使い方の基本から行うので、運動が苦手な子や、これからスポーツを始める子にもおすすめです。</p></details><details class="bg-white rounded-2xl shadow-card p-5"><summary class="font-bold text-kon cursor-pointer py-1">いま習っているスポーツがあっても参加できますか？</summary><p class="mt-2 text-sm leading-relaxed">もちろんです。ケガをしにくい体づくりは、どの競技にも役立ちます。いま取り組んでいる競技の土台づくりとして参加できます。</p></details><details class="bg-white rounded-2xl shadow-card p-5"><summary class="font-bold text-kon cursor-pointer py-1">適性診断とは何ですか？</summary><p class="mt-2 text-sm leading-relaxed">スピード・敏捷性・跳躍力・柔軟性などを測って、いまの体の強みと伸びしろを確かめるものです。測定の内容は回によって変わることがあります。</p></details></div>
+  </div>
+</section>
+
+
+<!-- 申込 -->
+<section class="py-12 md:py-20 bg-ac-soft">
+  <div class="max-w-3xl mx-auto px-4 text-center">
+    <h2 class="font-display font-black text-kon text-2xl md:text-3xl">体験・お問い合わせはこちらから</h2>
+    <p class="mt-3 text-sm md:text-base">ウマクスクールのお申し込みフォームに移動します。<br class="hidden sm:inline">「きそ体操教室」にチェックが入った状態で開きます。日程などが決まり次第、ご連絡します。</p>
+    <a href="../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry" class="mt-6 w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-kon hover:bg-kon-deep text-white font-display font-bold text-lg px-8 py-4 rounded-full shadow-card transition-colors">
+      申し込みフォームへ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+    </a>
+    <p class="mt-4 text-xs text-slate-500">メールでのお問い合わせ：<span class="select-all font-bold text-kon">Umaku.school@gmail.com</span></p>
+  </div>
+</section>
+
+</main>
+
+<!-- スマホ用 固定申込バー -->
+<div class="md:hidden fixed inset-x-0 bottom-0 z-50 bg-white/95 backdrop-blur border-t border-kon/10 px-4 pt-2.5" style="padding-bottom:max(.625rem,env(safe-area-inset-bottom))">
+  <a href="../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry" class="flex items-center justify-center gap-2 w-full bg-vita-orange active:bg-vita-dark text-white font-display font-bold text-base py-3.5 rounded-full shadow-card">きそ体操教室を申し込む <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+</div>
+
+<footer class="bg-kon-deep text-white/80 text-sm pb-24 md:pb-0">
+  <div class="max-w-5xl mx-auto px-5 py-8 flex flex-col sm:flex-row gap-3 justify-between leading-relaxed">
+    <p>運営：ウマクスクール設立準備委員会</p>
+    <p><a href="../#programs" class="underline underline-offset-4">ほかのプログラムを見る</a>　｜　<a href="../" class="underline underline-offset-4">ウマクスクールのトップへ</a></p>
+  </div>
+</footer>
+</body>
+</html>

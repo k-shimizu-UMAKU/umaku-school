@@ -11,6 +11,7 @@ PROGRAMS = [  # (パス, 表示名, 補足)
     ('senyo-fc.html', 'サッカー', 'SENYO F.C.'),
     ('dance.html', 'ダンス', 'SAKAI DANCE ZONE'),
     ('running/', '走り方教室', '阪堺病院SCAの体づくりつき'),
+    ('kiso/', 'きそ体操教室', '阪堺病院SCA・適性診断と体づくり'),
     ('volleyball/', 'バレーボール教室', '小4〜・親子OK'),
     ('shokuiku/', '食育講習会', '講師：小林勉シェフ'),
 ]
@@ -28,6 +29,7 @@ PAGES = [
     ('dance.html', '', '#line', '無料体験を申し込む', 'dance.html'),
     ('kiyaku.html', '', 'index.html#entry', '体験会に申し込む', None),
     ('running/index.html', '../', '../?program=%E8%B5%B0%E3%82%8A%E6%96%B9%E6%95%99%E5%AE%A4#entry', '体験を申し込む', 'running/'),
+    ('kiso/index.html', '../', '../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry', '体験を申し込む', 'kiso/'),
     ('volleyball/index.html', '../', '../?program=%E3%83%90%E3%83%AC%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%AB#entry', '体験を申し込む', 'volleyball/'),
     ('shokuiku/index.html', '../', '../?program=%E9%A3%9F%E8%82%B2%E8%AC%9B%E7%BF%92%E4%BC%9A#entry', '参加を申し込む', 'shokuiku/'),
     ('academy/index.html', '../', 'https://iichoshi-academy-sakai-2026.peatix.com', '申し込む（Peatix）', 'academy/'),
