@@ -28,6 +28,8 @@ PAGES = [
     ('senyo-fc.html', '', '#line', '無料体験を申し込む', 'senyo-fc.html'),
     ('dance.html', '', '#line', '無料体験を申し込む', 'dance.html'),
     ('kiyaku.html', '', 'index.html#entry', '体験会に申し込む', None),
+    ('senyo-fc-terms.html', '', 'senyo-fc.html#line', '無料体験を申し込む', 'senyo-fc.html'),
+    ('dance-terms.html', '', 'dance.html#line', '無料体験を申し込む', 'dance.html'),
     ('running/index.html', '../', '../?program=%E8%B5%B0%E3%82%8A%E6%96%B9%E6%95%99%E5%AE%A4#entry', '体験を申し込む', 'running/'),
     ('kiso/index.html', '../', '../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry', '体験を申し込む', 'kiso/'),
     ('volleyball/index.html', '../', '../?program=%E3%83%90%E3%83%AC%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%AB#entry', '体験を申し込む', 'volleyball/'),
