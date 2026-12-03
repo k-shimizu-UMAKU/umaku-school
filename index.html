@@ -21,7 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 
 <!-- Tailwind CSS（CDN版。本番公開時もこのままで動作します） -->
-<link rel="stylesheet" href="index.tw.css?v=b347fd8f">
+<link rel="stylesheet" href="index.tw.css?v=d46468b1">
 <script type="text/tailwind-config">
 tailwind.config = {
   theme: {
@@ -148,6 +148,7 @@ tailwind.config = {
       <div class="gn-dd"><button type="button" aria-expanded="false" aria-haspopup="true">プログラム<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button>
         <div class="gn-sub"><a href="senyo-fc.html"><b>サッカー</b><span>SENYO F.C.</span></a><a href="dance.html"><b>ダンス</b><span>SAKAI DANCE ZONE</span></a><a href="running/"><b>走り方教室</b><span>阪堺病院SCAの体づくりつき</span></a><a href="kiso/"><b>きそ体操教室</b><span>阪堺病院SCA・適性診断と体づくり</span></a><a href="volleyball/"><b>バレーボール教室</b><span>小4〜・親子OK</span></a><a href="shokuiku/"><b>食育講習会</b><span>講師：小林勉シェフ</span></a><hr><a class="gn-all" href="#programs">すべてのプログラムを見る →</a></div>
       </div>
+      <a href="nobishiro/">のびしろノート</a>
       <a href="#partners">連携体制</a><a href="#schedule">スケジュール</a><a href="#faq">よくある質問</a>
       <a class="gn-ev" href="academy/">12/13イベント</a>
       <a class="gn-cta" href="#entry">体験会に申し込む<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
@@ -162,6 +163,7 @@ tailwind.config = {
       <a href="academy/" style="color:#D96D08;font-weight:700">● 12/13イベント「いい調子ACADEMY in 堺」</a>
       <a href="#vision">私たちの想い</a>
       <details open><summary>プログラム<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary><div class="gn-kids"><a href="senyo-fc.html">サッカー<span>SENYO F.C.</span></a><a href="dance.html">ダンス<span>SAKAI DANCE ZONE</span></a><a href="running/">走り方教室<span>阪堺病院SCAの体づくりつき</span></a><a href="kiso/">きそ体操教室<span>阪堺病院SCA・適性診断と体づくり</span></a><a href="volleyball/">バレーボール教室<span>小4〜・親子OK</span></a><a href="shokuiku/">食育講習会<span>講師：小林勉シェフ</span></a><a href="#programs" style="color:#D96D08;font-weight:700">すべてのプログラムを見る</a></div></details>
+      <a href="nobishiro/">成長記録アプリ「のびしろノート」</a>
       <a href="#partners">連携体制</a><a href="#schedule">スケジュール</a><a href="#faq">よくある質問</a>
       <a class="gn-cta" href="#entry">体験会に申し込む<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
     </nav>
@@ -593,6 +595,40 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){g.classList
         </li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- ================= のびしろノート（特徴） ================= -->
+<section id="nobishiro" class="py-16 md:py-24 bg-gradient-to-br from-kon to-kon-deep text-white overflow-hidden">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-[1.1fr_1fr] gap-10 items-center">
+    <div class="reveal min-w-0">
+      <p class="font-display font-bold text-vita-yellow tracking-widest text-sm">ウマクスクールの特徴</p>
+      <h2 class="mt-2 font-display font-black text-2xl md:text-4xl leading-snug">すべての教室で、<br>成長が「見える」。</h2>
+      <p class="mt-4 text-white/90 leading-relaxed">ウマクスクールでは、成長記録アプリ<span class="font-bold text-vita-yellow">「のびしろノート」</span>を全教室で活用します。測定や練習の記録を1冊のノートにまとめ、伸びをグラフに。記録をまとめた「のびしろカード」をご家庭にお届けします。</p>
+      <ul class="mt-5 grid sm:grid-cols-3 gap-2 text-sm">
+        <li class="bg-white/10 rounded-xl px-3 py-2.5"><span class="font-bold">記録をひとつに</span></li>
+        <li class="bg-white/10 rounded-xl px-3 py-2.5"><span class="font-bold">伸びがグラフで見える</span></li>
+        <li class="bg-white/10 rounded-xl px-3 py-2.5"><span class="font-bold">カードが家族に届く</span></li>
+      </ul>
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="nobishiro/" class="inline-flex items-center justify-center gap-2 bg-vita-orange hover:bg-vita-dark text-white font-bold px-6 py-3.5 rounded-full shadow-card transition-colors">のびしろノートを見る<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+        <a href="nobishiro/#sample" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 font-bold px-6 py-3.5 rounded-full transition-colors">サンプルを見る</a>
+      </div>
+    </div>
+    <a href="nobishiro/#sample" class="reveal block text-slate-700" aria-label="のびしろカードのサンプルを見る">
+      <div class="relative bg-white rounded-[1.75rem] shadow-card p-5 sm:p-6 max-w-sm mx-auto rotate-[-1.5deg] hover:rotate-0 transition-transform">
+        <span class="absolute -top-3 right-5 bg-vita-yellow text-kon text-xs font-black px-3 py-1 rounded-full shadow">サンプル</span>
+        <div class="flex items-center justify-between"><p class="font-display font-black text-kon text-lg">のびしろカード</p><p class="text-xs text-slate-500">2026.12</p></div>
+        <p class="mt-1 text-sm text-slate-600">〇〇 さん（小学4年）</p>
+        <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+          <div class="bg-kon-light rounded-2xl py-3"><p class="text-xs font-bold text-slate-500">50m走</p><p class="font-display font-black text-kon text-xl">9.3<span class="text-xs">秒</span></p><p class="text-xs font-bold text-vita-green">▲0.5秒</p></div>
+          <div class="bg-orange-50 rounded-2xl py-3"><p class="text-xs font-bold text-slate-500">立ち幅跳び</p><p class="font-display font-black text-kon text-xl">158<span class="text-xs">cm</span></p><p class="text-xs font-bold text-vita-green">▲13cm</p></div>
+          <div class="bg-vita-greenlight rounded-2xl py-3"><p class="text-xs font-bold text-slate-500">開脚</p><p class="font-display font-black text-kon text-xl">○</p><p class="text-xs font-bold text-vita-green">できた！</p></div>
+        </div>
+        <svg viewBox="0 0 260 70" class="mt-3 w-full" aria-hidden="true"><line x1="20" y1="58" x2="250" y2="58" stroke="#CBD5E1"/><polyline points="30,50 100,36 170,26 240,12" fill="none" stroke="#F5821F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g fill="#fff" stroke="#F5821F" stroke-width="3"><circle cx="30" cy="50" r="4"/><circle cx="100" cy="36" r="4"/><circle cx="170" cy="26" r="4"/><circle cx="240" cy="12" r="5" fill="#F5821F"/></g></svg>
+        <p class="mt-2 text-xs text-slate-500 text-center">※名前・記録は架空のサンプルです</p>
+      </div>
+    </a>
   </div>
 </section>
 

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>のびしろノート｜ウマクスクール</title>
+<meta name="description" content="ウマクスクールの成長記録アプリ「のびしろノート」。すべての教室で記録を残し、伸びをグラフと「のびしろカード」で見える化します。">
+<meta property="og:title" content="のびしろノート｜ウマクスクール">
+<meta property="og:description" content="ウマクスクールの成長記録アプリ「のびしろノート」。すべての教室で記録を残し、伸びをグラフと「のびしろカード」で見える化します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://k-shimizu-umaku.github.io/umaku-school/nobishiro/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.tw.css?v=6e96dc09">
+<script type="text/tailwind-config">
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      kon:  { light:'#EEF3FB', DEFAULT:'#22346B', deep:'#161F45' },
+      vita: { orange:'#F5821F', dark:'#D96D08', green:'#3E9B4F', greenlight:'#E9F5EB', yellow:'#F9B915' },
+      ac:   { DEFAULT:'#F5821F', dark:'#D96D08', soft:'#EEF3FB' },
+    },
+    fontFamily: { display:['"Zen Maru Gothic"','sans-serif'], body:['"Noto Sans JP"','sans-serif'] },
+    boxShadow: { card:'0 6px 24px -10px rgba(34,52,107,.28)' },
+  } }
+}
+</script>
+<style>
+  html { scroll-behavior:smooth; scroll-padding-top:5rem; }
+  .lane { background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.18) 0 2px, transparent 2px 64px); }
+  .dots { background-image: radial-gradient(rgba(34,52,107,.10) 1.5px, transparent 1.5px); background-size:18px 18px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body class="font-body text-[15px] md:text-base text-slate-700 bg-white antialiased">
+
+<!-- GNAV -->
+<style>
+.gn{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(34,52,107,.1);font-family:"Noto Sans JP",sans-serif}
+.gn *{box-sizing:border-box}
+.gn-in{max-width:72rem;margin:0 auto;padding:0 16px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gn-logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex-shrink:0}
+.gn-logo img{height:34px;width:auto;display:block}
+.gn-logo b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;color:#22346B;font-size:17px;line-height:1.2}
+.gn-logo small{display:block;color:#64748b;font-size:11px;letter-spacing:.04em}
+.gn-pc{display:none;align-items:center;gap:22px;font-size:14px;font-weight:500;white-space:nowrap}
+.gn-pc>a,.gn-dd>button{color:#22346B;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:8px 0;display:inline-flex;align-items:center;gap:4px}
+.gn-pc>a:hover,.gn-dd>button:hover{color:#F5821F}
+.gn-ev{color:#D96D08!important;font-weight:700}
+.gn-ev:before{content:"";width:8px;height:8px;border-radius:50%;background:#F5821F;display:inline-block;margin-right:2px}
+.gn .gn-cta,.gn-pc>a.gn-cta{display:inline-flex;align-items:center;gap:6px;background:#F5821F;color:#fff!important;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;text-decoration:none;box-shadow:0 6px 24px -10px rgba(34,52,107,.28);white-space:nowrap}
+.gn .gn-cta:hover{background:#D96D08;color:#fff}
+.gn-dd{position:relative}
+.gn-dd svg{transition:transform .2s}
+.gn-dd.open svg{transform:rotate(180deg)}
+.gn-sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:270px;background:#fff;border:1px solid rgba(34,52,107,.1);border-radius:16px;box-shadow:0 16px 40px -12px rgba(34,52,107,.35);padding:8px;display:none}
+.gn-dd.open .gn-sub{display:block}
+@media (hover:hover) and (min-width:1024px){.gn-dd:hover .gn-sub{display:block}.gn-dd:hover svg{transform:rotate(180deg)}}
+.gn-sub a{display:block;padding:10px 12px;border-radius:10px;color:#22346B;text-decoration:none}
+.gn-sub a:hover,.gn-sub a.cur{background:#EEF3FB}
+.gn-sub a b{display:block;font-weight:700;font-size:14px}
+.gn-sub a span{display:block;font-size:12px;color:#64748b;margin-top:1px}
+.gn-sub hr{border:0;border-top:1px solid #eef2f7;margin:6px 4px}
+.gn-sub .gn-all{font-size:13px;font-weight:700;color:#D96D08}
+.gn-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;background:none;color:#22346B;border-radius:10px;cursor:pointer}
+.gn-btn:hover{background:#EEF3FB}
+.gn-btn .x{display:none}.gn.open .gn-btn .x{display:block}.gn.open .gn-btn .h{display:none}
+.gn-sp{display:none;border-top:1px solid rgba(34,52,107,.1);background:#fff;max-height:calc(100vh - 64px);overflow-y:auto}
+.gn.open .gn-sp{display:block}
+.gn-sp nav{padding:8px 16px 20px;display:flex;flex-direction:column}
+.gn-sp a,.gn-sp summary{display:flex;align-items:center;justify-content:space-between;padding:14px 4px;border-bottom:1px solid #f1f5f9;color:#22346B;font-weight:500;font-size:15px;text-decoration:none;cursor:pointer;list-style:none}
+.gn-sp summary::-webkit-details-marker{display:none}
+.gn-sp details[open] summary svg{transform:rotate(180deg)}
+.gn-sp .gn-kids{background:#F8FAFC;border-radius:12px;margin:6px 0 4px;padding:2px 12px}
+.gn-sp .gn-kids a{font-size:14px;padding:12px 2px}
+.gn-sp .gn-kids a:last-child{border-bottom:0}
+.gn-sp .gn-kids a span{font-size:11px;color:#64748b;font-weight:400;margin-left:8px;text-align:right}
+.gn-sp .gn-kids a.cur{color:#D96D08;font-weight:700}
+.gn-sp .gn-cta{justify-content:center;margin-top:16px;padding:14px;font-size:15px}
+@media (min-width:1024px){.gn-pc{display:flex}.gn-btn,.gn-sp,.gn.open .gn-sp{display:none!important}}
+@media (max-width:380px){.gn-logo small{display:none}}
+@media (min-width:1024px) and (max-width:1199px){.gn-logo small{display:none}.gn-pc{gap:14px;font-size:13px}.gn .gn-cta{padding:9px 14px;font-size:13px}}
+</style>
+<header id="gnav" class="gn">
+  <div class="gn-in">
+    <a href="../" class="gn-logo" aria-label="ウマクスクールのトップへ"><img src="../img/um.png" alt=""><span><b>ウマクスクール</b><small>堺区の総合型地域スポーツクラブ</small></span></a>
+    <nav class="gn-pc" aria-label="グローバルメニュー">
+      <a href="../#vision">私たちの想い</a>
+      <div class="gn-dd"><button type="button" aria-expanded="false" aria-haspopup="true">プログラム<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button>
+        <div class="gn-sub"><a href="../senyo-fc.html"><b>サッカー</b><span>SENYO F.C.</span></a><a href="../dance.html"><b>ダンス</b><span>SAKAI DANCE ZONE</span></a><a href="../running/"><b>走り方教室</b><span>阪堺病院SCAの体づくりつき</span></a><a href="../kiso/"><b>きそ体操教室</b><span>阪堺病院SCA・適性診断と体づくり</span></a><a href="../volleyball/"><b>バレーボール教室</b><span>小4〜・親子OK</span></a><a href="../shokuiku/"><b>食育講習会</b><span>講師：小林勉シェフ</span></a><hr><a class="gn-all" href="../#programs">すべてのプログラムを見る →</a></div>
+      </div>
+      <a href="../nobishiro/" aria-current="page">のびしろノート</a>
+      <a href="../#partners">連携体制</a><a href="../#schedule">スケジュール</a><a href="../#faq">よくある質問</a>
+      <a class="gn-ev" href="../academy/">12/13イベント</a>
+      <a class="gn-cta" href="../#entry">体験会に申し込む<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+    </nav>
+    <button type="button" class="gn-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnavSp">
+      <svg class="h" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="x" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div id="gnavSp" class="gn-sp">
+    <nav aria-label="メニュー">
+      <a href="../academy/" style="color:#D96D08;font-weight:700">● 12/13イベント「いい調子ACADEMY in 堺」</a>
+      <a href="../#vision">私たちの想い</a>
+      <details open><summary>プログラム<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary><div class="gn-kids"><a href="../senyo-fc.html">サッカー<span>SENYO F.C.</span></a><a href="../dance.html">ダンス<span>SAKAI DANCE ZONE</span></a><a href="../running/">走り方教室<span>阪堺病院SCAの体づくりつき</span></a><a href="../kiso/">きそ体操教室<span>阪堺病院SCA・適性診断と体づくり</span></a><a href="../volleyball/">バレーボール教室<span>小4〜・親子OK</span></a><a href="../shokuiku/">食育講習会<span>講師：小林勉シェフ</span></a><a href="../#programs" style="color:#D96D08;font-weight:700">すべてのプログラムを見る</a></div></details>
+      <a href="../nobishiro/">成長記録アプリ「のびしろノート」</a>
+      <a href="../#partners">連携体制</a><a href="../#schedule">スケジュール</a><a href="../#faq">よくある質問</a>
+      <a class="gn-cta" href="../#entry">体験会に申し込む<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+    </nav>
+  </div>
+</header>
+<script>
+(function(){var g=document.getElementById('gnav');if(!g)return;
+var b=g.querySelector('.gn-btn'),d=g.querySelector('.gn-dd'),db=d&&d.querySelector('button');
+if(b)b.addEventListener('click',function(){var o=g.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');});
+g.querySelectorAll('.gn-sp a').forEach(function(a){a.addEventListener('click',function(){g.classList.remove('open');b&&b.setAttribute('aria-expanded','false');});});
+if(db)db.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');db.setAttribute('aria-expanded',o);});
+document.addEventListener('click',function(e){if(d&&!d.contains(e.target)){d.classList.remove('open');db&&db.setAttribute('aria-expanded','false');}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){g.classList.remove('open');d&&d.classList.remove('open');}});
+})();
+</script>
+<!-- /GNAV -->
+
+<main>
+
+<section class="relative bg-gradient-to-br from-kon to-kon-deep text-white pt-24 pb-14 md:pt-32 md:pb-20 overflow-hidden">
+  <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-vita-orange/20" aria-hidden="true"></div>
+  <div class="relative max-w-5xl mx-auto px-4 grid md:grid-cols-[1.15fr_1fr] gap-10 items-center">
+    <div class="min-w-0">
+      <p class="inline-block bg-vita-yellow text-kon text-xs font-bold px-3 py-1 rounded-full">ウマクスクールの全教室で活用</p>
+      <h1 class="mt-4 font-display font-black text-[2.4rem] md:text-6xl leading-tight">のびしろノート</h1>
+      <p class="mt-3 font-display font-bold text-lg md:text-2xl text-vita-yellow">がんばりが、記録と数字で「見える」。</p>
+      <p class="mt-4 leading-relaxed text-white/90">ウマクスクールの成長記録アプリです。どの教室に通っても、測定や練習の記録をひとつのノートに残し、子どもの「のびしろ」を見える化。成長の記録は「のびしろカード」にして、ご家庭にお届けします。</p>
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="#sample" class="inline-flex items-center justify-center gap-2 bg-vita-orange hover:bg-vita-dark text-white font-bold px-6 py-3.5 rounded-full shadow-card transition-colors">サンプルを見る <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+        <a href="../#programs" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 font-bold px-6 py-3.5 rounded-full transition-colors">教室を見る</a>
+      </div>
+    </div>
+    <div class="text-slate-700">
+<div class="relative bg-white rounded-[1.75rem] shadow-card p-5 sm:p-6 border-4 border-white ring-1 ring-kon/10 max-w-sm mx-auto rotate-[-1.5deg]">
+  <span class="absolute -top-3 right-5 bg-vita-yellow text-kon text-[11px] font-black px-3 py-1 rounded-full shadow">サンプル</span>
+  <div class="flex items-center justify-between">
+    <p class="font-display font-black text-kon text-lg">のびしろカード</p>
+    <p class="text-xs text-slate-500">2026.12</p>
+  </div>
+  <p class="mt-1 text-sm text-slate-600">〇〇 さん（小学4年）</p>
+  <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+    <div class="bg-ac-soft rounded-2xl py-3"><p class="text-[11px] font-bold text-slate-500">50m走</p><p class="font-display font-black text-kon text-xl">9.3<span class="text-xs">秒</span></p><p class="text-[11px] font-bold text-vita-green">▲0.5秒</p></div>
+    <div class="bg-orange-50 rounded-2xl py-3"><p class="text-[11px] font-bold text-slate-500">立ち幅跳び</p><p class="font-display font-black text-kon text-xl">158<span class="text-xs">cm</span></p><p class="text-[11px] font-bold text-vita-green">▲13cm</p></div>
+    <div class="bg-vita-greenlight rounded-2xl py-3"><p class="text-[11px] font-bold text-slate-500">開脚</p><p class="font-display font-black text-kon text-xl">○</p><p class="text-[11px] font-bold text-vita-green">できた！</p></div>
+  </div>
+  <div class="mt-4 rounded-2xl bg-slate-50 p-3">
+    <p class="text-[11px] font-bold text-slate-500">50m走のきろく<span class="font-normal">（上にいくほど速い）</span></p>
+    <svg viewBox="0 0 260 90" class="mt-1 w-full" role="img" aria-label="50m走のタイムが4か月で9.8秒から9.3秒に伸びたサンプルのグラフ">
+      <line x1="20" y1="75" x2="250" y2="75" stroke="#CBD5E1" stroke-width="1"/>
+      <polyline points="30,62 100,46 170,34 240,16" fill="none" stroke="#F5821F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#fff" stroke="#F5821F" stroke-width="3"><circle cx="30" cy="62" r="4"/><circle cx="100" cy="46" r="4"/><circle cx="170" cy="34" r="4"/><circle cx="240" cy="16" r="5" fill="#F5821F"/></g>
+      <g font-size="10" fill="#64748B" text-anchor="middle"><text x="30" y="88">9月</text><text x="100" y="88">10月</text><text x="170" y="88">11月</text><text x="240" y="88">12月</text></g>
+      <g font-size="10" fill="#22346B" font-weight="700" text-anchor="middle"><text x="30" y="54">9.8</text><text x="240" y="9">9.3</text></g>
+    </svg>
+  </div>
+  <p class="mt-3 text-sm leading-relaxed bg-kon-light rounded-2xl p-3"><span class="font-bold text-kon">指導員より：</span>スタートの1歩目がとても速くなりました！次は腕ふりを大きくしてみよう。</p>
+</div></div>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 dots">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-dark tracking-widest text-xs">FEATURE</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">のびしろノートでできること</h2>
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-vita-orange text-3xl">01</p><p class="mt-2 font-bold text-kon">記録をひとつに</p><p class="mt-2 text-sm leading-relaxed">体力測定や教室ごとの記録を、ひとりに1冊のノートにまとめます。教室が変わっても、記録はつながります。</p></div>
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-vita-orange text-3xl">02</p><p class="mt-2 font-bold text-kon">伸びがグラフで見える</p><p class="mt-2 text-sm leading-relaxed">前回からどれだけ伸びたかを、グラフでひと目で。小さな成長も見逃しません。</p></div>
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-vita-orange text-3xl">03</p><p class="mt-2 font-bold text-kon">のびしろカードが届く</p><p class="mt-2 text-sm leading-relaxed">記録をまとめた「のびしろカード」を、ご家庭にお届けします。家族で成長を一緒に喜べます。</p></div>
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-vita-orange text-3xl">04</p><p class="mt-2 font-bold text-kon">次の目標がわかる</p><p class="mt-2 text-sm leading-relaxed">指導員からのひとことで、次に何をがんばればいいかがわかります。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sample" class="py-12 md:py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-dark tracking-widest text-xs">SAMPLE</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">のびしろカードのサンプル</h2>
+    <p class="mt-3 text-sm text-slate-500">※名前・記録はすべて架空のサンプルです。実際の項目やデザインは変わることがあります。</p>
+    <div class="mt-8 grid md:grid-cols-[1fr_1fr] gap-8 items-center">
+      <div class="text-slate-700">
+<div class="relative bg-white rounded-[1.75rem] shadow-card p-5 sm:p-6 border-4 border-white ring-1 ring-kon/10 max-w-sm mx-auto rotate-[-1.5deg]">
+  <span class="absolute -top-3 right-5 bg-vita-yellow text-kon text-[11px] font-black px-3 py-1 rounded-full shadow">サンプル</span>
+  <div class="flex items-center justify-between">
+    <p class="font-display font-black text-kon text-lg">のびしろカード</p>
+    <p class="text-xs text-slate-500">2026.12</p>
+  </div>
+  <p class="mt-1 text-sm text-slate-600">〇〇 さん（小学4年）</p>
+  <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+    <div class="bg-ac-soft rounded-2xl py-3"><p class="text-[11px] font-bold text-slate-500">50m走</p><p class="font-display font-black text-kon text-xl">9.3<span class="text-xs">秒</span></p><p class="text-[11px] font-bold text-vita-green">▲0.5秒</p></div>
+    <div class="bg-orange-50 rounded-2xl py-3"><p class="text-[11px] font-bold text-slate-500">立ち幅跳び</p><p class="font-display font-black text-kon text-xl">158<span class="text-xs">cm</span></p><p class="text-[11px] font-bold text-vita-green">▲13cm</p></div>
+    <div class="bg-vita-greenlight rounded-2xl py-3"><p class="text-[11px] font-bold text-slate-500">開脚</p><p class="font-display font-black text-kon text-xl">○</p><p class="text-[11px] font-bold text-vita-green">できた！</p></div>
+  </div>
+  <div class="mt-4 rounded-2xl bg-slate-50 p-3">
+    <p class="text-[11px] font-bold text-slate-500">50m走のきろく<span class="font-normal">（上にいくほど速い）</span></p>
+    <svg viewBox="0 0 260 90" class="mt-1 w-full" role="img" aria-label="50m走のタイムが4か月で9.8秒から9.3秒に伸びたサンプルのグラフ">
+      <line x1="20" y1="75" x2="250" y2="75" stroke="#CBD5E1" stroke-width="1"/>
+      <polyline points="30,62 100,46 170,34 240,16" fill="none" stroke="#F5821F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#fff" stroke="#F5821F" stroke-width="3"><circle cx="30" cy="62" r="4"/><circle cx="100" cy="46" r="4"/><circle cx="170" cy="34" r="4"/><circle cx="240" cy="16" r="5" fill="#F5821F"/></g>
+      <g font-size="10" fill="#64748B" text-anchor="middle"><text x="30" y="88">9月</text><text x="100" y="88">10月</text><text x="170" y="88">11月</text><text x="240" y="88">12月</text></g>
+      <g font-size="10" fill="#22346B" font-weight="700" text-anchor="middle"><text x="30" y="54">9.8</text><text x="240" y="9">9.3</text></g>
+    </svg>
+  </div>
+  <p class="mt-3 text-sm leading-relaxed bg-kon-light rounded-2xl p-3"><span class="font-bold text-kon">指導員より：</span>スタートの1歩目がとても速くなりました！次は腕ふりを大きくしてみよう。</p>
+</div></div>
+      <ul class="grid gap-3 text-sm">
+        <li class="bg-kon-light rounded-2xl p-4"><span class="font-bold text-kon">いまの記録</span>　測定した項目と、前回からの伸びを表示します。</li>
+        <li class="bg-kon-light rounded-2xl p-4"><span class="font-bold text-kon">きろくのグラフ</span>　月ごとの記録を並べて、伸びの流れが見えます。</li>
+        <li class="bg-kon-light rounded-2xl p-4"><span class="font-bold text-kon">指導員より</span>　がんばったところと、次のチャレンジをひとことで。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 bg-kon-light">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-dark tracking-widest text-xs">RECORD</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">どんなことを記録するの？</h2>
+    <div class="mt-6 grid md:grid-cols-2 gap-4">
+      <div class="bg-white rounded-2xl shadow-card p-6">
+        <p class="font-bold text-kon text-lg">共通の体力測定</p>
+        <p class="mt-1 text-xs text-slate-500">阪堺病院SCAと一緒に行う測定（例）</p>
+        <ul class="mt-3 grid grid-cols-2 gap-2 text-sm">
+          <li class="bg-ac-soft rounded-xl px-3 py-2"><span class="font-bold">走る</span>　50m走・20m走・プロアジリティ</li>
+          <li class="bg-orange-50 rounded-xl px-3 py-2"><span class="font-bold">跳ぶ</span>　立ち幅跳び・立ち三段跳び</li>
+          <li class="bg-vita-greenlight rounded-xl px-3 py-2"><span class="font-bold">やわらかさ</span>　開脚・伸脚・ブリッジ</li>
+          <li class="bg-yellow-50 rounded-xl px-3 py-2"><span class="font-bold">投げる・蹴る</span>　ソフトボール投げ・リフティング</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-2xl shadow-card p-6">
+        <p class="font-bold text-kon text-lg">教室ごとの記録</p>
+        <p class="mt-1 text-xs text-slate-500">それぞれの競技に合った項目を記録します</p>
+        <ul class="mt-3 grid gap-2 text-sm">
+          <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">サッカー</span><span>リフティングの回数 など</span></li>
+          <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">走り方教室</span><span>50m走・スタートのタイム など</span></li>
+          <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">きそ体操</span><span>体力測定・柔軟性 など</span></li>
+          <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">ダンス<br>バレー</span><span>できるようになった技・ステップ など</span></li>
+        </ul>
+        <p class="mt-3 text-xs text-slate-500">※記録する項目は、教室ごとに指導員と決めていきます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 bg-white">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-dark tracking-widest text-xs">FLOW</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">のびしろノートの流れ</h2>
+    <ol class="mt-6 grid gap-3"><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-ac text-white font-display font-black grid place-items-center">1</span><p class="font-bold text-kon">測る・記録する</p><p class="mt-1 text-sm leading-relaxed">教室や測定会で、指導員が記録をのびしろノートに入力します。</p></li><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-ac text-white font-display font-black grid place-items-center">2</span><p class="font-bold text-kon">伸びを見る</p><p class="mt-1 text-sm leading-relaxed">前回からの伸びや、これまでの記録をグラフで確認します。</p></li><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-ac text-white font-display font-black grid place-items-center">3</span><p class="font-bold text-kon">のびしろカードが届く</p><p class="mt-1 text-sm leading-relaxed">記録をまとめたカードを、公式LINEなどでご家庭にお届けします。</p></li><li class="relative bg-white rounded-2xl shadow-card p-5 pl-16"><span class="absolute left-5 top-5 w-8 h-8 rounded-full bg-ac text-white font-display font-black grid place-items-center">4</span><p class="font-bold text-kon">次の目標へ</p><p class="mt-1 text-sm leading-relaxed">指導員からのひとことを手がかりに、次のチャレンジへ。</p></li></ol>
+  </div>
+</section>
+
+<section class="py-12 md:py-20 dots">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="font-display font-bold text-vita-dark tracking-widest text-xs">FAQ</p><h2 class="mt-1 font-display font-black text-kon text-2xl md:text-3xl">よくある質問</h2>
+    <div class="mt-6 grid gap-3"><details class="bg-white rounded-2xl shadow-card p-5"><summary class="font-bold text-kon cursor-pointer py-1">のびしろノートは、どの教室で使えますか？</summary><p class="mt-2 text-sm leading-relaxed">ウマクスクールのすべての教室で使っていく予定です。いくつかの教室に通う場合も、記録は1冊のノートにまとまります。</p></details><details class="bg-white rounded-2xl shadow-card p-5"><summary class="font-bold text-kon cursor-pointer py-1">保護者はどうやって記録を見られますか？</summary><p class="mt-2 text-sm leading-relaxed">記録をまとめた「のびしろカード」を、公式LINEなどでご家庭にお届けします。</p></details><details class="bg-white rounded-2xl shadow-card p-5"><summary class="font-bold text-kon cursor-pointer py-1">子どもの記録はほかの人に見られませんか？</summary><p class="mt-2 text-sm leading-relaxed">記録はクラブで管理し、カードはご家庭ごとにお届けします。ほかのご家庭に記録が届くことはありません。</p></details></div>
+  </div>
+</section>
+
+
+<section class="py-12 md:py-20 bg-ac-soft"><div class="max-w-3xl mx-auto px-4 text-center">
+    <h2 class="font-display font-black text-kon text-2xl md:text-3xl">のびしろノートは、すべての教室で</h2>
+    <p class="mt-3 text-sm md:text-base">気になる教室の体験から、のびしろノートを始めてみませんか。</p>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="../#programs" class="inline-flex items-center justify-center gap-2 bg-kon hover:bg-kon-deep text-white font-display font-bold text-lg px-8 py-4 rounded-full shadow-card">教室を見る <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+      <a href="../#entry" class="inline-flex items-center justify-center gap-2 bg-vita-orange hover:bg-vita-dark text-white font-display font-bold text-lg px-8 py-4 rounded-full shadow-card">体験に申し込む <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+    </div></div></section>
+</main>
+
+<!-- スマホ用 固定申込バー -->
+<div class="md:hidden fixed inset-x-0 bottom-0 z-50 bg-white/95 backdrop-blur border-t border-kon/10 px-4 pt-2.5" style="padding-bottom:max(.625rem,env(safe-area-inset-bottom))">
+  <a href="../#programs" class="flex items-center justify-center gap-2 w-full bg-vita-orange active:bg-vita-dark text-white font-display font-bold text-base py-3.5 rounded-full shadow-card">教室を見る <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
+</div>
+
+<footer class="bg-kon-deep text-white/80 text-sm pb-24 md:pb-0">
+  <div class="max-w-5xl mx-auto px-5 py-8 flex flex-col sm:flex-row gap-3 justify-between leading-relaxed">
+    <p>運営：ウマクスクール設立準備委員会</p>
+    <p><a href="../#programs" class="underline underline-offset-4">ほかのプログラムを見る</a>　｜　<a href="../" class="underline underline-offset-4">ウマクスクールのトップへ</a></p>
+  </div>
+</footer>
+</body>
+</html>

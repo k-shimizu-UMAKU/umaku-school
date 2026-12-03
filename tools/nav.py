@@ -28,6 +28,7 @@ PAGES = [
     ('senyo-fc.html', '', '#line', '無料体験を申し込む', 'senyo-fc.html'),
     ('dance.html', '', '#line', '無料体験を申し込む', 'dance.html'),
     ('kiyaku.html', '', 'index.html#entry', '体験会に申し込む', None),
+    ('nobishiro/index.html', '../', '../#entry', '体験会に申し込む', 'nobishiro/'),
     ('senyo-fc-terms.html', '', 'senyo-fc.html#line', '無料体験を申し込む', 'senyo-fc.html'),
     ('dance-terms.html', '', 'dance.html#line', '無料体験を申し込む', 'dance.html'),
     ('running/index.html', '../', '../?program=%E8%B5%B0%E3%82%8A%E6%96%B9%E6%95%99%E5%AE%A4#entry', '体験を申し込む', 'running/'),
@@ -120,6 +121,7 @@ def build(B, cta_href, cta_label, current):
       <div class="gn-dd"><button type="button" aria-expanded="false" aria-haspopup="true">プログラム{CHEV}</button>
         <div class="gn-sub">{sub_pc}<hr><a class="gn-all" href="{sec('#programs')}">すべてのプログラムを見る →</a></div>
       </div>
+      <a href="{B}nobishiro/"{' aria-current="page"' if current == 'nobishiro/' else ''}>のびしろノート</a>
       {links_pc}
       <a class="gn-ev" href="{B}academy/"{ev_cur}>12/13イベント</a>
       <a class="gn-cta" href="{cta_href}"{tgt}>{cta_label}{ARROW}</a>
@@ -134,6 +136,7 @@ def build(B, cta_href, cta_label, current):
       <a href="{B}academy/" style="color:#D96D08;font-weight:700">● 12/13イベント「いい調子ACADEMY in 堺」</a>
       <a href="{sec(LINKS[0][0])}">{LINKS[0][1]}</a>
       <details open><summary>プログラム{CHEV}</summary><div class="gn-kids">{sub_sp}<a href="{sec('#programs')}" style="color:#D96D08;font-weight:700">すべてのプログラムを見る</a></div></details>
+      <a href="{B}nobishiro/">成長記録アプリ「のびしろノート」</a>
       {links_sp}
       <a class="gn-cta" href="{cta_href}"{tgt}>{cta_label}{ARROW}</a>
     </nav>
