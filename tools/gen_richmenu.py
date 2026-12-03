@@ -230,13 +230,14 @@ def event_block(w, h):
 def event4():
     img = Image.new('RGB', (W, H), 'white')
     EW = 2 * CW
-    img.paste(event_block(EW, H), (0, 0))
-    cell_logo(img, EW, 0, w=W - EW)
-    cell_basic(img, EW, CH, GREEN, icon_pencil, '体験申込', 'お問い合わせ', w=W - EW, h=H - CH)
+    LW = W - EW  # 左列 834px
+    img.paste(event_block(EW, H), (LW, 0))
+    cell_logo(img, 0, 0, w=LW)
+    cell_basic(img, 0, CH, GREEN, icon_pencil, '体験申込', 'お問い合わせ', w=LW, h=H - CH)
     d = ImageDraw.Draw(img)
-    d.line([(EW, 0), (EW, H)], fill='white', width=4)
-    d.line([(EW, CH), (W, CH)], fill='white', width=4)
-    d.line([(EW + 2, 0), (EW + 2, CH)], fill=(225, 225, 225), width=3)
+    d.line([(LW, 0), (LW, H)], fill='white', width=4)
+    d.line([(0, CH), (LW, CH)], fill='white', width=4)
+    d.line([(LW - 2, 0), (LW - 2, CH)], fill=(225, 225, 225), width=3)
     return img
 
 
