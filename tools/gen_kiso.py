@@ -14,7 +14,7 @@ PROG = 'きそ体操教室'
 E = entry(PROG)
 
 photo_hero = ns['photo_hero']
-hero = photo_hero('../img/kiso_hero.jpg','阪堺病院SCAのトレーナーが小学生のスタートダッシュを測定している様子','小学生｜スポーツをしている子・これから始める子','bg-vita-green text-white','きそ体操教室','ケガをしない体の「土台」を、<br class="sm:hidden">医療のプロと。','阪堺病院SCAのトレーナーが主役の体づくり教室です。いまの体を<span class="font-bold text-white">測って知る「適性診断」</span>と、ケガをしにくい<span class="font-bold text-white">基礎体幹づくり</span>で、どのスポーツにも活きる体を育てます。',[(E,'体験を申し込む',True),('#coach','指導するのは',False)],'写真：阪堺病院SCAによる測定の様子（写真提供：阪堺病院SCA）','70% center')
+hero = photo_hero('../img/kiso_hero.jpg','スタートダッシュの測定に取り組む小学生と、記録する阪堺病院SCAのトレーナー','小学生｜スポーツをしている子・これから始める子','bg-vita-green text-white','きそ体操教室','ケガをしない体の「土台」を、<br class="sm:hidden">医療のプロと。','阪堺病院SCAのトレーナーが主役の体づくり教室です。いまの体を<span class="font-bold text-white">測って知る「適性診断」</span>と、ケガをしにくい<span class="font-bold text-white">基礎体幹づくり</span>で、どのスポーツにも活きる体を育てます。',[(E,'体験を申し込む',True),('#coach','指導するのは',False)],'写真：阪堺病院SCAによる測定の様子（写真提供：阪堺病院SCA）','75% center')
 
 
 body = hero + f'''
@@ -51,10 +51,10 @@ body = hero + f'''
   <div class="max-w-5xl mx-auto px-4">
     {h2('PHOTO','測定・指導の様子','text-vita-green')}
     <div class="mt-6 grid md:grid-cols-2 gap-4">
-      <figure><img src="../img/kiso_measure.jpg" alt="阪堺病院SCAのトレーナーが、並んだ子どもたちのスプリントを測定している様子" class="w-full rounded-2xl shadow-card aspect-[4/3] object-cover"><figcaption class="mt-2 text-xs text-slate-500">タブレットと計測機器で、スプリントのタイムを1人ずつ記録します。</figcaption></figure>
+      <figure><img src="../img/kiso_measure.jpg" alt="タブレットで測定結果を記録する阪堺病院SCAの岡野敬一郎トレーナー" class="w-full rounded-2xl shadow-card aspect-[4/3] object-cover"><figcaption class="mt-2 text-xs text-slate-500">計測機器のタイムを、トレーナーがその場でタブレットに記録します。</figcaption></figure>
       <figure><img src="../img/kiso_hero.jpg" alt="スタートダッシュの測定に取り組む小学生" class="w-full rounded-2xl shadow-card aspect-[4/3] object-cover"><figcaption class="mt-2 text-xs text-slate-500">スタートの姿勢から、加速する力を測ります。</figcaption></figure>
     </div>
-    <p class="mt-3 text-xs text-slate-500">写真提供：阪堺病院SCA（お子さまの顔などはぼかしています）</p>
+    <p class="mt-3 text-xs text-slate-500">写真提供：阪堺病院SCA</p>
   </div>
 </section>
 
