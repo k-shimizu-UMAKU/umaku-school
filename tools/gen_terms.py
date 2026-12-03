@@ -148,7 +148,7 @@ tailwind.config = {{ theme: {{ extend: {{
       <p class="font-display font-bold text-kon text-lg">体験・お問い合わせ</p>
       <div class="mt-4 flex flex-col sm:flex-row gap-3 justify-center">
         <a href="{d["back"]}#line" class="inline-flex items-center justify-center gap-2 bg-vita-orange hover:opacity-90 text-white font-bold px-6 py-3.5 rounded-full">体験を申し込む</a>
-        <a href="https://www.instagram.com/umaku_school/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border border-kon/20 text-kon font-bold px-6 py-3.5 rounded-full hover:bg-kon-light">公式Instagram</a>
+        <a href="https://www.instagram.com/umaku.school/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border border-kon/20 text-kon font-bold px-6 py-3.5 rounded-full hover:bg-kon-light">公式Instagram</a>
       </div>
       <p class="mt-4 text-xs text-slate-500">LINE公式アカウント ID：<span class="select-all font-bold">@419ggvnf</span></p>
     </section>
