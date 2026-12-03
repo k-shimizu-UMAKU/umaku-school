@@ -6,6 +6,14 @@ import os, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+BANK_KIYO = [
+    ('銀行名', '紀陽銀行（金融機関コード：0163）'),
+    ('支店名', '堺支店（支店コード：851）'),
+    ('口座種別', '普通'),
+    ('口座番号', '822222'),
+    ('口座名義', 'ウマクスクールセツリツジユンビイインカイ'),
+]
+
 BANK = [
     ('銀行名', '住信SBIネット銀行（金融機関コード：0038）'),
     ('支店名', '法人第一支店（支店コード：106）'),
@@ -17,7 +25,7 @@ BANK = [
 PAGES = {
     'senyo-fc-terms.html': dict(
         name='SENYO F.C.', full='SENYO F.C.（泉陽フットボールクリニック）', accent='#D7262C', soft='#FDECEC',
-        back='senyo-fc.html', fees=[('年会費', '2,500'), ('月会費', '2,000')],
+        back='senyo-fc.html', bank=BANK_KIYO, fees=[('年会費', '2,500'), ('月会費', '2,000')],
         fee_note='遠征費など別途必要な場合があります。',
         after='ご入金の確認が取れ次第、SENYO F.C.の会員用LINE公式アカウントへご招待します。次の練習スケジュールは、そちらでご確認ください。',
         title='SENYO FOOTBALL CLINIC 規約',
@@ -75,7 +83,7 @@ def page(fn, d):
     e = html.escape
     fees = ''.join(f'<div class="flex-1 min-w-[8rem] bg-ac-soft rounded-2xl px-5 py-4"><p class="text-sm font-bold text-ac">{k}</p><p class="mt-1 font-display font-black text-kon"><span class="text-3xl">{v}</span> 円</p></div>' for k, v in d['fees'])
     note = f'<p class="mt-3 text-sm text-slate-500">※{d["fee_note"]}</p>' if d['fee_note'] else ''
-    bank = ''.join(f'<div class="grid grid-cols-[6rem_1fr] gap-3 py-3 border-b border-kon/10 last:border-0"><dt class="text-sm font-bold text-kon">{k}</dt><dd class="min-w-0 flex items-center justify-between gap-2 flex-wrap"><span class="select-all font-medium">{v}</span>' + (f'<button type="button" class="copy shrink-0 inline-flex items-center gap-1 text-xs font-bold text-ac border border-ac/40 rounded-full px-3 py-1.5" data-copy="{v}">{ICON_COPY}コピー</button>' if k == '口座番号' else '') + '</dd></div>' for k, v in BANK)
+    bank = ''.join(f'<div class="grid grid-cols-[6rem_1fr] gap-3 py-3 border-b border-kon/10 last:border-0"><dt class="text-sm font-bold text-kon">{k}</dt><dd class="min-w-0 flex items-center justify-between gap-2 flex-wrap"><span class="select-all font-medium">{v}</span>' + (f'<button type="button" class="copy shrink-0 inline-flex items-center gap-1 text-xs font-bold text-ac border border-ac/40 rounded-full px-3 py-1.5" data-copy="{v}">{ICON_COPY}コピー</button>' if k == '口座番号' else '') + '</dd></div>' for k, v in d.get('bank', BANK))
     arts = ''
     for i, (h, ps) in enumerate(d['articles']):
         body = ''.join(f'<p class="mt-1 leading-relaxed">{e(p)}</p>' for p in ps)
