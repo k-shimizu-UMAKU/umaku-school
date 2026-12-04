@@ -35,7 +35,7 @@ PAGES = [
     ('kiso/index.html', '../', '../?program=%E3%81%8D%E3%81%9D%E4%BD%93%E6%93%8D%E6%95%99%E5%AE%A4#entry', '体験を申し込む', 'kiso/'),
     ('volleyball/index.html', '../', '../?program=%E3%83%90%E3%83%AC%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%AB#entry', '体験を申し込む', 'volleyball/'),
     ('shokuiku/index.html', '../', '../?program=%E9%A3%9F%E8%82%B2%E8%AC%9B%E7%BF%92%E4%BC%9A#entry', '参加を申し込む', 'shokuiku/'),
-    ('academy/index.html', '../', 'https://iichoshi-academy-sakai-2026.peatix.com', '申し込む（Peatix）', 'academy/'),
+    ('academy/index.html', '../', '../#entry', '体験会に申し込む', None),
 ]
 
 CSS = '''<style>
@@ -123,7 +123,6 @@ def build(B, cta_href, cta_label, current):
       </div>
       <a href="{B}nobishiro/"{' aria-current="page"' if current == 'nobishiro/' else ''}>のびしろノート</a>
       {links_pc}
-      <a class="gn-ev" href="{B}academy/"{ev_cur}>12/13イベント</a>
       <a class="gn-cta" href="{cta_href}"{tgt}>{cta_label}{ARROW}</a>
     </nav>
     <button type="button" class="gn-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnavSp">
@@ -133,7 +132,6 @@ def build(B, cta_href, cta_label, current):
   </div>
   <div id="gnavSp" class="gn-sp">
     <nav aria-label="メニュー">
-      <a href="{B}academy/" style="color:#D96D08;font-weight:700">● 12/13イベント「いい調子ACADEMY in 堺」</a>
       <a href="{sec(LINKS[0][0])}">{LINKS[0][1]}</a>
       <details open><summary>プログラム{CHEV}</summary><div class="gn-kids">{sub_sp}<a href="{sec('#programs')}" style="color:#D96D08;font-weight:700">すべてのプログラムを見る</a></div></details>
       <a href="{B}nobishiro/">成長記録アプリ「のびしろノート」</a>

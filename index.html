@@ -12,7 +12,6 @@
 <meta property="og:description" content="堺市堺区発・多世代型の総合型地域スポーツクラブ。体験会を順次開催予定！">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://k-shimizu-umaku.github.io/umaku-school/">
-<meta property="og:image" content="https://k-shimizu-umaku.github.io/umaku-school/academy/img/ogp.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚽</text></svg>">
 
 <!-- Googleフォント：見出し＝Zen Maru Gothic（丸ゴシックで温かみ）／本文＝Noto Sans JP（信頼感） -->
@@ -21,7 +20,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 
 <!-- Tailwind CSS（CDN版。本番公開時もこのままで動作します） -->
-<link rel="stylesheet" href="index.tw.css?v=d46468b1">
+<link rel="stylesheet" href="index.tw.css?v=2ae8e68c">
 <script type="text/tailwind-config">
 tailwind.config = {
   theme: {
@@ -150,7 +149,6 @@ tailwind.config = {
       </div>
       <a href="nobishiro/">のびしろノート</a>
       <a href="#partners">連携体制</a><a href="#schedule">スケジュール</a><a href="#faq">よくある質問</a>
-      <a class="gn-ev" href="academy/">12/13イベント</a>
       <a class="gn-cta" href="#entry">体験会に申し込む<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
     </nav>
     <button type="button" class="gn-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnavSp">
@@ -160,7 +158,6 @@ tailwind.config = {
   </div>
   <div id="gnavSp" class="gn-sp">
     <nav aria-label="メニュー">
-      <a href="academy/" style="color:#D96D08;font-weight:700">● 12/13イベント「いい調子ACADEMY in 堺」</a>
       <a href="#vision">私たちの想い</a>
       <details open><summary>プログラム<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary><div class="gn-kids"><a href="senyo-fc.html">サッカー<span>SENYO F.C.</span></a><a href="dance.html">ダンス<span>SAKAI DANCE ZONE</span></a><a href="running/">走り方教室<span>阪堺病院SCAの体づくりつき</span></a><a href="kiso/">きそ体操教室<span>阪堺病院SCA・適性診断と体づくり</span></a><a href="volleyball/">バレーボール教室<span>小4〜・親子OK</span></a><a href="shokuiku/">食育講習会<span>講師：小林勉シェフ</span></a><a href="#programs" style="color:#D96D08;font-weight:700">すべてのプログラムを見る</a></div></details>
       <a href="nobishiro/">成長記録アプリ「のびしろノート」</a>
@@ -227,10 +224,6 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){g.classList
       </ul>
     </div>
 
-    <!-- スマホ用：12/13イベントのバナー（イベント期間中のみ。終わったらこのブロックを削除） -->
-    <a href="academy/" class="lg:hidden block rounded-3xl overflow-hidden shadow-soft">
-      <img src="academy/img/banner_sq.png" alt="いい調子ACADEMY in 堺　2026年12月13日（日）J-GREEN堺　申込受付中" class="w-full h-auto" width="1080" height="1080">
-    </a>
 
     <!-- 右：多世代グラウンドのイラスト（コード描画） -->
     <div class="relative mx-auto w-full max-w-md aspect-square" aria-hidden="true">
@@ -276,33 +269,6 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){g.classList
   </div>
 </section>
 
-<!-- ================= お知らせバー ================= -->
-<div class="bg-vita-orange text-white">
-  <a href="academy/" class="max-w-6xl mx-auto px-5 py-3.5 flex items-center justify-center gap-3 text-sm md:text-base font-bold hover:opacity-90 transition-opacity">
-    <span class="shrink-0 bg-white text-vita-dark text-xs px-2.5 py-0.5 rounded-full">申込受付中</span>
-    <span>12/13（日）いい調子ACADEMY in 堺｜親子で選べるスポーツ体験 → 詳しく見る</span>
-  </a>
-</div>
-
-<!-- ================= イベントバナー（12/13） ================= -->
-<section class="hidden lg:block py-10 md:py-14 bg-white">
-  <div class="max-w-6xl mx-auto px-5">
-    <a href="academy/" class="block rounded-3xl overflow-hidden shadow-soft hover:-translate-y-0.5 transition-transform">
-      <picture>
-        <source media="(max-width: 640px)" srcset="academy/img/banner_sq.png">
-        <img src="academy/img/banner_wide.png" alt="いい調子ACADEMY in 堺　2026年12月13日（日）J-GREEN堺　申込受付中" class="w-full h-auto" width="1600" height="600">
-      </picture>
-    </a>
-    <div class="mt-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
-      <p class="text-slate-600">aub × ウマクスクール共同開催。サッカー・走り方教室・ダンスから選べる親子のスポーツ体験です。<br class="hidden md:block">小学4年生〜中学2年生／参加費1人2,000円／<b class="text-vita-dark">申込締切 12/11（金）</b></p>
-      <div class="flex flex-wrap gap-3 shrink-0">
-        <a href="academy/" class="inline-flex items-center gap-2 bg-white border-2 border-kon/20 hover:border-vita-orange text-kon font-bold px-6 py-3 rounded-full transition-colors">詳しく見る</a>
-        <a href="https://iichoshi-academy-sakai-2026.peatix.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-vita-orange hover:bg-vita-dark text-white font-bold px-6 py-3 rounded-full shadow-card transition-colors">Peatixで申し込む
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ================= 堺区のいま（課題） ================= -->
 <section class="py-16 md:py-24">
@@ -786,14 +752,6 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){g.classList
     <!-- 予定リスト（編集ポイント：カードを複製して行事を追加できます） -->
     <div class="reveal mt-10 md:mt-14 max-w-3xl mx-auto">
       <div class="space-y-3">
-        <a href="academy/" class="bg-white rounded-2xl p-5 shadow-card flex flex-wrap items-center gap-x-4 gap-y-2 ring-2 ring-vita-orange hover:-translate-y-0.5 transition-transform">
-          <span class="text-xs font-bold bg-vita-orange text-white px-3 py-1 rounded-full">受付中</span>
-          <div class="flex-1 min-w-[220px]">
-            <p class="font-bold text-kon">いい調子ACADEMY in 堺（aub × ウマクスクール共同開催）</p>
-            <p class="text-xs text-slate-500 mt-0.5">2026年12月13日（日）9:00–13:00／J-GREEN堺／小学4年生〜中学2年生</p>
-          </div>
-          <span class="text-sm font-bold text-vita-dark">詳しく見る →</span>
-        </a>
         <div class="bg-white rounded-2xl p-5 shadow-card flex flex-wrap items-center gap-x-4 gap-y-2">
           <span class="text-xs font-bold bg-slate-200 text-slate-600 px-3 py-1 rounded-full">準備中</span>
           <div class="flex-1 min-w-[220px]">
