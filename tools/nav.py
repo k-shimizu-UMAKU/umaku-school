@@ -36,6 +36,7 @@ PAGES = [
     ('volleyball/index.html', '../', '../?program=%E3%83%90%E3%83%AC%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%AB#entry', '体験を申し込む', 'volleyball/'),
     ('shokuiku/index.html', '../', '../?program=%E9%A3%9F%E8%82%B2%E8%AC%9B%E7%BF%92%E4%BC%9A#entry', '参加を申し込む', 'shokuiku/'),
     ('academy/index.html', '../', '../#entry', '体験会に申し込む', None),
+    ('kuji/index.html', '../', '../#entry', '体験会に申し込む', None),
 ]
 
 CSS = '''<style>
