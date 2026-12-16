@@ -7,10 +7,6 @@ import os, re, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GROWING = "https://www.toto-growing.com/"
 
-idx = open(os.path.join(ROOT, "index.html"), encoding="utf8").read()
-# トップページのフッターに表示中のスポーツくじロゴ（公式ロゴ画像）を再利用
-m = re.search(r'<!-- ▼▼ スポーツ振興くじ助成 表示 ▼▼.*?<img src="(data:image/png;base64,[^"]+)"', idx, flags=re.S)
-LOGO = m.group(1)
 
 ky = open(os.path.join(ROOT, "kiyaku.html"), encoding="utf8").read()
 head = ky[:ky.index("<main")]
@@ -79,7 +75,7 @@ main = '''<main class="pt-24 pb-16">
       <h1 class="mt-2 font-display font-black text-kon text-2xl md:text-3xl text-center leading-snug">スポーツくじ助成事業の<br class="sm:hidden">ご紹介</h1>
 
       <div class="mt-8 grid place-items-center">
-        <img src="''' + LOGO + '''" alt="スポーツくじ（toto・BIG・WINNER）ロゴマーク" class="h-16 w-auto">
+        <img src="../img/growing_banner.jpg" alt="スポーツくじ 私たちはスポーツ振興くじ助成を受けています" width="400" height="88" class="max-w-full h-auto">
         <p class="mt-2 text-xs text-slate-500">スポーツ振興くじ助成事業</p>
       </div>
 
