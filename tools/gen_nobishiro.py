@@ -88,7 +88,7 @@ body = f'''
     <div class="mt-6 grid md:grid-cols-2 gap-4">
       <div class="bg-white rounded-2xl shadow-card p-6">
         <p class="font-bold text-kon text-lg">共通の体力測定</p>
-        <p class="mt-1 text-xs text-slate-500">阪堺病院SCAと一緒に行う測定（例）</p>
+        <p class="mt-1 text-xs text-slate-500">測定する項目（例）</p>
         <ul class="mt-3 grid grid-cols-2 gap-2 text-sm">
           <li class="bg-ac-soft rounded-xl px-3 py-2"><span class="font-bold">走る</span>　50m走・20m走・プロアジリティ</li>
           <li class="bg-orange-50 rounded-xl px-3 py-2"><span class="font-bold">跳ぶ</span>　立ち幅跳び・立ち三段跳び</li>
@@ -102,7 +102,6 @@ body = f'''
         <ul class="mt-3 grid gap-2 text-sm">
           <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">サッカー</span><span>リフティングの回数 など</span></li>
           <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">走り方教室</span><span>50m走・スタートのタイム など</span></li>
-          <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">きそ体操</span><span>体力測定・柔軟性 など</span></li>
           <li class="flex gap-3 items-center"><span class="shrink-0 w-24 font-bold text-kon">ダンス<br>バレー</span><span>できるようになった技・ステップ など</span></li>
         </ul>
         <p class="mt-3 text-xs text-slate-500">※記録する項目は、教室ごとに指導員と決めていきます。</p>

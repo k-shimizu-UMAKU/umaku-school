@@ -147,13 +147,13 @@ def steps(items):
 
 # ---------------- 走り方教室 ----------------
 run_body = f'''
-{photo_hero('../img/run_hero.jpg','トラックを走る子どもたち','小学生中心・中学生歓迎','bg-vita-yellow text-kon','走り方教室','速く走れる「体」と、速く走る「コツ」。','前半は阪堺病院SCAのスタッフによる体づくり、後半は陸上の指導員による走り方の技術。運動会はもちろん、どんなスポーツにもつながる「走る土台」をつくります。',[(entry('走り方教室'),'体験を申し込む',True),('#coach','指導するのは',False)],PEXELS,'40% center')}
+{photo_hero('../img/run_hero.jpg','トラックを走る子どもたち','小学生中心・中学生歓迎','bg-vita-yellow text-kon','走り方教室','速く走れる「体」と、速く走る「コツ」。','陸上の指導員による走り方の教室。運動会はもちろん、どんなスポーツにもつながる「走る土台」をつくります。',[(entry('走り方教室'),'体験を申し込む',True),('#coach','指導するのは',False)],PEXELS,'40% center')}
 
 <section class="py-12 md:py-20 dots">
   <div class="max-w-5xl mx-auto px-4">
     {h2('POINT','この教室の3つのポイント')}
     <div class="mt-6 grid md:grid-cols-3 gap-4">
-      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-ac text-3xl">01</p><p class="mt-2 font-bold text-kon">医療のプロと「体づくり」</p><p class="mt-2 text-sm leading-relaxed">阪堺病院SCAのスタッフが、ケガをしにくい体の使い方や、走るための柔軟性・バランスを指導します。</p></div>
+      <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-ac text-3xl">01</p><p class="mt-2 font-bold text-kon">走るための「体づくり」</p><p class="mt-2 text-sm leading-relaxed">ケガをしにくい体の使い方や、走るための柔軟性・バランスを身につけます。</p></div>
       <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-ac text-3xl">02</p><p class="mt-2 font-bold text-kon">陸上指導員が「走りの技術」</p><p class="mt-2 text-sm leading-relaxed">姿勢・腕振り・足の運び・スタートなど、速く走るためのコツを、一人ひとりの走りを見ながら伝えます。</p></div>
       <div class="bg-white rounded-2xl shadow-card p-6"><p class="font-display font-black text-ac text-3xl">03</p><p class="mt-2 font-bold text-kon">伸びが「見える」</p><p class="mt-2 text-sm leading-relaxed">測った記録は成長記録アプリ「のびしろノート」に残します。前回からの伸びが、子どもにも保護者にも分かります。</p></div>
     </div>
@@ -166,7 +166,7 @@ run_body = f'''
     <p class="mt-3 text-sm text-slate-500">内容は参加者の学年・人数に合わせて調整します。</p>
     {steps([
       ('あいさつ・ウォームアップ','その日のテーマを共有し、体を温めます。'),
-      ('体づくり（阪堺病院SCA）','柔軟性・バランス・体幹など、走るための体の準備。ケガ予防の考え方も学びます。'),
+      ('体づくり','柔軟性・バランス・体幹など、走るための体の準備。ケガ予防の考え方も学びます。'),
       ('走りの基本（陸上指導員）','姿勢・腕振り・足の運びを、ドリルで一つずつ身につけます。'),
       ('スタート・加速の練習','運動会やかけっこで差がつく、スタートと加速のコツ。'),
       ('記録・ふりかえり','タイムなどを測って、のびしろノートに記録。次回までの課題を確認します。'),
@@ -182,10 +182,6 @@ run_body = f'''
         <img src="../img/coach_kibe.jpg" alt="岐部あゆか指導員" class="w-24 h-32 rounded-xl object-cover bg-black shrink-0">
         <div class="min-w-0"><p class="text-xs font-bold text-ac">走りの技術</p><p class="mt-1 font-display font-black text-kon text-xl">岐部 あゆか</p><p class="text-sm text-slate-500">ウマクスクール 陸上指導員</p><p class="mt-3 text-sm leading-relaxed">走り方教室のメイン指導員。子どもたち一人ひとりの走りを見て、速く走るためのコツを伝えます。</p></div>
       </div>
-      <div class="bg-white rounded-2xl shadow-card p-6 flex gap-5 items-start">
-        <div class="w-24 h-32 rounded-xl bg-kon text-white grid place-items-center shrink-0 font-display font-black text-2xl">SCA</div>
-        <div class="min-w-0"><p class="text-xs font-bold text-ac">体づくり</p><p class="mt-1 font-display font-black text-kon text-xl">阪堺病院 SCA</p><p class="text-sm text-slate-500">連携パートナー</p><p class="mt-3 text-sm leading-relaxed">医療機関のスタッフが、体づくりとケガの予防を担当。体力測定と成長の記録にも関わります。</p></div>
-      </div>
     </div>
   </div>
 </section>
@@ -198,7 +194,7 @@ run_body = f'''
       ('体験会','<span class="font-bold text-kon">2027年1月開催予定</span>　日程・会場は'+TBD),
       ('参加費',TBD),
       ('持ち物','運動しやすい服装・運動靴・飲み物'),
-      ('指導','岐部あゆか指導員（陸上）／阪堺病院SCA（体づくり）'),
+      ('指導','岐部あゆか指導員（陸上）'),
     ])}
   </div>
 </section>
@@ -466,7 +462,7 @@ dance_body = f'''
 '''
 
 pages = [
-    ('running', '走り方教室', '阪堺病院SCAの体づくりと、岐部あゆか指導員による走り方の技術を一緒に学ぶ、ウマクスクールの走り方教室。小学生中心・中学生歓迎。体験会は2027年1月開催予定。', '#22346B', '#161F45', '#EEF3FB', '走り方教室', run_body),
+    ('running', '走り方教室', '岐部あゆか指導員による走り方の技術を学ぶ、ウマクスクールの走り方教室。小学生中心・中学生歓迎。体験会は2027年1月開催予定。', '#22346B', '#161F45', '#EEF3FB', '走り方教室', run_body),
     ('shokuiku', '食育講習会', '元・在ケニア日本大使公邸料理長の小林勉シェフが講師。成長期の子どもとジュニアアスリートのための食事のコツを親子で学ぶ、ウマクスクールの食育講習会。', '#F5821F', '#D96D08', '#FFF5EA', '食育講習会', shoku_body),
     ('volleyball', 'バレーボール教室', '小学4年生から参加できる、ウマクスクールのバレーボール教室。初心者・親子参加OK、4号球で基本から。初回は2027年1月9日（土）午前の予定。', '#2A9BD0', '#1E7FAD', '#E8F5FC', 'バレーボール', vb_body),
 ]
